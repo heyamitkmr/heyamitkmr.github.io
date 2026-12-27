@@ -120,7 +120,7 @@
     "category": "tools",
     "slug": "stet",
     "title": "Stet",
-    "description": "",
+    "description": "Suggests edits for your prose.",
     "emoji": "🛠️",
     "url": "/tools/stet/",
     "icon": "/tools/stet/library-icon.svg"
