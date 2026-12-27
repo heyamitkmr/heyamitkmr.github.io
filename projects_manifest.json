@@ -118,6 +118,15 @@
   },
   {
     "category": "tools",
+    "slug": "stet",
+    "title": "Stet",
+    "description": "",
+    "emoji": "🛠️",
+    "url": "/tools/stet/",
+    "icon": "/tools/stet/library-icon.svg"
+  },
+  {
+    "category": "tools",
     "slug": "subtext",
     "title": "Subtext. (From NextFive)",
     "description": "Translate with nuance (casual or formal, literal meaning, alternatives) and save words to a review deck.",
